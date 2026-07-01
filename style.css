@@ -1,0 +1,62 @@
+html {
+    width: 100%;
+    height: 100vh;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background: linear-gradient(45deg, #a8c0ff, #b36578);
+}
+
+#main-container {
+    width: 700px;
+    height: 500px;
+    border-radius: 8px;
+    border: 2px solid rgb(91, 72, 72);
+    box-shadow: 2px 2px 8px;
+    
+}
+
+.zones-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    
+}
+
+#title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 5rem;
+}
+
+.box {
+    width: 50px;
+    height: 50px;
+    background: #b9f;
+    border: 2px solid black;
+}
+
+.zone {
+    width: 150px;
+    height: 150px;
+    border: thick dashed;
+}
+
+.zone-over {
+    opacity: 0.5;
+}
+
+.red {
+    border-color: #f33;
+}
