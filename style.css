@@ -22,7 +22,7 @@ body {
     border-radius: 8px;
     border: 2px solid rgb(91, 72, 72);
     box-shadow: 2px 2px 8px;
-    
+    text-align: center;   
 }
 
 .zones-container {
@@ -38,6 +38,7 @@ body {
     text-align: center;
     font-size: 3rem;
     margin-bottom: 5rem;
+    font-weight: 500;
 }
 
 .box {
@@ -45,6 +46,7 @@ body {
     height: 50px;
     background: #b9f;
     border: 2px solid black;
+    border-radius: 3px;
 }
 
 .zone {
@@ -59,4 +61,11 @@ body {
 
 .red {
     border-color: #f33;
+}
+
+#main-container p {
+    margin-top: 4rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: rgb(34, 43, 48);
 }
